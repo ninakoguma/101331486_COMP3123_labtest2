@@ -14,6 +14,10 @@ react weather app using openweathermap api and axios.
 - `src/WeatherTempApp.js` - displays the weather card and forecast slots from props
 - `src/App.css` - styles the layout and pastel cards
 
+## api used
+- openweathermap current weather api (`/data/2.5/weather`) for current temp, high/low, clouds, feels like, humidity, wind speed, pressure, and condition icons
+- openweathermap 5-day / 3-hour forecast api (`/data/2.5/forecast`) for upcoming forecast slots
+
 ## how to run it
 1. install packages:
    ```bash
